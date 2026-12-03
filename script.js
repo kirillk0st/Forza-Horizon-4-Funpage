@@ -106,11 +106,4 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lightbox&&lightbox.classList.contains('open'))closeLightbox()});
 
   /* Ð½ÐµÐ¾Ð½Ð¾Ð²Ñ‹Ð¹ ÑÐ²ÐµÑ‚ ÑÐ»ÐµÐ´ÑƒÐµÑ‚ Ð·Ð° ÐºÑƒÑ€ÑÐ¾Ñ€Ð¾Ð¼ Ð² Ð³ÐµÑ€Ð¾Ðµ */
-  var hero=$('.hero');
-  if(hero&&!reduce&&window.matchMedia('(hover:hover)').matches){
-    hero.addEventListener('pointermove',function(e){
-      var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;
-      hero.style.background='radial-gradient(520px circle at '+x+'% '+y+'%,rgba(255,43,214,.22),transparent 60%),radial-gradient(70% 55% at 50% 0%,rgba(255,43,214,.2),transparent 70%),#07060f';
-    });
-  }
 })();
